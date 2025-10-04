@@ -6,10 +6,12 @@ while True:
     userNumberInput = int(input("guess:"))
 
     if userNumberInput == randomNumber:
-        print("you guessed it right" +
+        print("you guessed it right\n" +
                "Your score is: " + str(score))
+        break
     else:
-        print("bad luck, the number was " + str(randomNumber) )
+        print("bad luck,try again" )
         score-=1
         if score == 0:
             print("game over")
+        break
